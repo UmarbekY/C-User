@@ -1,16 +1,23 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Create User Project 📌 About The Project
 
-Currently, two official plugins are available:
+Create User is a simple and interactive web application where users can create their own profile by entering personal information. After clicking the Create User button, the user can add their details, and a personal user card/page will appear on the screen.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application also keeps track of how many users have been created with a live Number of Users counter.
 
-## React Compiler
+✨ Features 👤 Create new users 📝 Add first name and last name 📍 Add address/location 🖼️ Upload profile image 🎂 Enter age 💼 Add job/profession 🚻 Select gender 📄 Display user profile card 🔢 Live user counter 📊 Real-time number of users tracking ⚙️ How It Works Click the Create User button Fill in the required information: Profile Image First Name Last Name Age Address Job Gender Submit the form The application will: Create a user profile card Display the entered information Increase the user count automatically 🛠️ Technologies Used HTML CSS JavaScript React 🚀 Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clone the repository:
 
-## Expanding the ESLint configuration
+</> Bash git clone https://github.com/your-username/create-user.git
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open the project folder:
+
+</> Bash cd create-user
+
+/screenshot.png 📈 Future Improvements Edit user information Delete users Save data with LocalStorage Connect backend/database Add authentication system 👨‍💻 Author
+
+Umarbek Yuldashov
+
+GitHub: @UmarbekY
